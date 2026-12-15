@@ -297,3 +297,20 @@ ul, ol { list-style: none; }
 .job-ph span { font-family: var(--display); font-weight: 900; font-size: clamp(22px, 2.6vw, 30px); }
 .price-table .yen.same { font-family: var(--body); font-size: 14px; font-weight: 500; color: var(--ink-soft); }
 .cmp .tax { display: block; font-size: 11px; font-weight: 400; color: var(--ink-soft); }
+
+/* 撮影サンプル */
+.smp-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+.smp-tabs button { font: inherit; font-weight: 700; padding: 10px 22px; border-radius: 999px; border: 2px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer; }
+.smp-tabs button[aria-selected="true"] { background: var(--ink); color: #fff; }
+.smp-panel { display: grid; gap: 48px; }
+.smp-panel[hidden] { display: none; }
+.smp { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.smp-main { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
+.smp-main img { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.smp-side h3 { font-family: var(--display); font-size: 24px; }
+.smp-count { color: var(--ink-soft); font-size: 14px; margin-top: 4px; }
+.smp-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; }
+.smp-thumbs button { display: block; width: 100%; padding: 0; border: 2px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; background: #fff; cursor: pointer; }
+.smp-thumbs button[aria-current="true"] { border-color: var(--sun-deep); }
+.smp-thumbs img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+@media (max-width: 760px) { .smp { grid-template-columns: 1fr; gap: 16px; } .smp-thumbs { grid-template-columns: repeat(6, 1fr); gap: 6px; } }

@@ -28,4 +28,26 @@
       msg.scrollIntoView({ block: 'center' });
     });
   }
+  // 撮影サンプル：タブとサムネイル
+  var tabs = document.querySelectorAll('.smp-tabs [role="tab"]');
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tabs.forEach(function (o) {
+        var on = o === t;
+        o.setAttribute('aria-selected', on ? 'true' : 'false');
+        document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
+      });
+    });
+  });
+  document.querySelectorAll('.smp').forEach(function (a) {
+    var main = a.querySelector('.smp-main img');
+    a.querySelectorAll('.smp-thumbs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        main.src = b.dataset.src;
+        main.alt = main.alt.replace(/（.*?）/, '（' + b.getAttribute('aria-label').replace('を表示', '') + '）');
+        a.querySelectorAll('.smp-thumbs button').forEach(function (o) { o.removeAttribute('aria-current'); });
+        b.setAttribute('aria-current', 'true');
+      });
+    });
+  });
 })();

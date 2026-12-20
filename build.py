@@ -10,9 +10,9 @@ NAV = [
     ("index.html#about", "GOATについて", "about"),
     ("index.html#work", "お仕事", None),
     ("index.html#flow", "ご利用の流れ", None),
-    ("index.html#faq", "よくある質問", None),
     ("index.html#office", "事業所情報", None),
-    ("ec.html", "企業の方へ", "ec"),
+    ("ec.html", "物販代行", "ec"),
+    ("cleaning.html", "清掃代行", "cleaning"),
 ]
 
 HEAD = """<!DOCTYPE html>
@@ -75,8 +75,8 @@ FOOT = """</main>
         <h3>企業の方へ</h3>
         <ul>
           <li><a href="ec.html">物販代行・EC代行</a></li>
-          <li><a href="ec.html#price">料金</a></li>
-          <li><a href="ec.html#flow">ご利用の流れ</a></li>
+          <li><a href="ec.html#price">物販代行の料金</a></li>
+          <li><a href="cleaning.html">民泊・ホテル清掃代行</a></li>
         </ul>
       </div>
       <div>

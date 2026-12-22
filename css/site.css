@@ -289,6 +289,8 @@ ul, ol { list-style: none; }
 .signature { margin-top: 32px; text-align: right; font-weight: 700; }
 .staff { display: flex; flex-wrap: wrap; gap: 10px; }
 .staff li { background: #fff; border-radius: 999px; padding: 8px 20px; font-weight: 500; }
+.staff-note { margin-top: 20px; line-height: 1.9; }
+.staff-note b { font-weight: 700; }
 
 /* review marker for draft */
 .todo { background: #ffe9a8; outline: 2px dashed #d79a00; outline-offset: 2px; border-radius: 4px; padding: 0 4px; }
